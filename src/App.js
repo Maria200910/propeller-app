@@ -5,17 +5,17 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+        <img src={logo} className="App-logo" alt="Propeller logo" />
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          Propeller App - Update Logo
         </p>
         <a
           className="App-link"
-          href="https://reactjs.org"
+          href="https://github.com/Maria200910/propeller-app"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          View Propeller Repository
         </a>
       </header>
     </div>
